@@ -1,0 +1,47 @@
+[
+  {
+    "Sheet_name": "target_AutoRuns",
+    "Cell_Range": "J2:J1000",
+    "Formula": "AND(COUNTIF(baseline_AutoRuns!$J:$J, J2) = 0, J2<>\"\")"
+  },
+  {
+    "Sheet_name": "target_net_connect",
+    "Cell_Range": "G2:G1000",
+    "Formula": "AND(COUNTIF(baseline_net_connect!$G:$G, G2) = 0, G2<>\"\")"
+  },
+  {
+    "Sheet_name": "target_plist",
+    "Cell_Range": "E2:E1000",
+    "Formula": "AND(COUNTIF(baseline_plist!$E:$E, E2) = 0, E2<>\"\")"
+  },
+  {
+    "Sheet_name": "target_scheduled_tasks",
+    "Cell_Range": "H2:H1000",
+    "Formula": "AND(COUNTIF(baseline_scheduled_tasks!$H:$H, H2) = 0, H2<>\"\")"
+  },
+  {
+    "Sheet_name": "target_services",
+    "Cell_Range": "F2:F1000",
+    "Formula": "AND(COUNTIF(baseline_services!$F:$F, F2) = 0, F2<>\"\")"
+  },
+  {
+    "Sheet_name": "target_prefetch",
+    "Column": "ExecutableName"
+  },
+  {
+    "Sheet_name": "target_shimcache",
+    "Column": "Path"
+  },
+  {
+    "Sheet_name": "target_amcache",
+    "Column": "FullPath"
+  },
+  {
+    "Sheet_name": "target_registry_system",
+    "Column": "ValueData"
+  },
+  {
+    "Sheet_name": "target_registry_users",
+    "Column": "ValueData"
+  }
+]
