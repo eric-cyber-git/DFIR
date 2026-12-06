@@ -1,11 +1,3 @@
-> **Frozen — WinIR v1.0.0.**
-> This is the original toolkit, preserved unchanged at git tag `v1.0.0` and on
-> branch `v1-legacy`. The write-up linked below describes this code, which is
-> why it stays reachable. It receives no feature work.
->
-> The current architecture is described in the [root README](../../README.md).
-
----
 
 # Windows Incident Response Triage Toolkit
 
